@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/zextras/service-discover-template/compare/v1.0.0...v1.1.0) (2026-12-09)
+
+### Features
+
+* **deps:** update consul-template to 0.42.1 ([#77](https://github.com/zextras/service-discover-template/issues/77)) ([01a510d](https://github.com/zextras/service-discover-template/commit/01a510d880143d8cb5c7cb9e384f3656f7cce200))
+
 ## 1.0.0 (2026-06-11)
 
 ### Features
