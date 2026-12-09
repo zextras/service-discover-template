@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 
 pkgname=service-discover-template
-pkgver=0.36.0 # renovate: datasource=github-releases depName=hashicorp/consul-template
-pkgrel=2
+pkgver=0.42.1 # renovate: datasource=github-releases depName=hashicorp/consul-template
+pkgrel=1
 pkgdesc="Template rendering, notifier, and supervisor for Carbonio service-discover"
 arch=('aarch64' 'x86_64')
 url="https://github.com/hashicorp/consul-template"
@@ -40,10 +40,10 @@ sha256sums=(
   '2cd68358698e3d9bf1eed2c564027d884ec5af99310eff6aed7d5243823d97be'
 )
 sha256sums_aarch64=(
-  '261a599f411042808b430e44c6f9b6be4c19ed36a5b56dcc9e5d1f0a64576c6c'
+  '125afde2fef95fef6e65eb596120e9b45edc9f76f78d001438974f1121abdfaa'
 )
 sha256sums_x86_64=(
-  '9844aebb997b81dd5b58a6ddadbf650eca4b200ccbc2ad680d817528a73c0d3a'
+  'ab86817a4acf619c6612d99b8e11496a81027f2b84632887c941c3e7d43cbaa7'
 )
 
 prepare() {
